@@ -27,6 +27,7 @@ Each row is a 30-day average at the time of the export. Use this to compare acro
 | 2026-08-04 | Phase 2 day 29 (97 cm waist) | 76.4 kg (daily) / 76.7 kg 7d avg | 7.3 hrs | 1.7 hrs | 4.0 hrs | 0.5 hrs | 16.0 br/min | 96.7% | 35.6 °C | 54.3 bpm | 54.4 ms | 37.72 | 8597.1 | 735.5 kcal |
 | 2026-08-20 | Phase 2 day 45 (96 cm waist) | 74.7 kg (daily) / 75.5 kg 7d avg | 7.1 hrs | 1.8 hrs | 3.7 hrs | 0.6 hrs | 15.7 br/min | 96.7% | 35.6 °C | 52.7 bpm | 57.6 ms | 37.51 | 8553.5 | 706.5 kcal |
 | 2026-09-05 | Bali refeed day 8 (95 cm waist) — highest HRV on record | 74.4 kg (daily) / 75.3 kg phase mean | 6.9 hrs | 1.7 hrs | 3.5 hrs | 0.5 hrs | 15.7 br/min | 96.8% | 35.7 °C | 53.1 bpm | 60.1 ms | 37.89 | 8553.6 | 670.5 kcal |
+| 2026-12-05 | Maintenance day 68. Activity collapse: steps −43% and active kcal −40% vs 5 Sep (weather + lax training, Mathew's own account). Resting HR +5.5 bpm and HRV −3.4 ms vs the Sep peak, though both improving over the last 30d vs 90d. Sleep materially better (+0.6 hrs). Cold in late Oct. | 77.0 kg (7-reading avg 23 Nov–2 Dec) | 7.5 hrs | 2.1 hrs | 4.5 hrs | 0.5 hrs | 15.0 br/min | 96.7% | 36.0 °C | 58.6 bpm | 56.7 ms | 37.48 | 4901.7 | 405.2 kcal |
 ---
 
 ## Notable Deltas (Apr 12 → May 5, 23 days)
