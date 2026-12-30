@@ -1,6 +1,6 @@
 {
   "_note": "Live derived metrics — updated each agent session. This is the source of truth for data-derived estimates. Do not use dashboard.json for TDEE or rate-of-loss; use this file. When any value changes, update it here in the same session.",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-30",
   "maintenance_phase": {
     "name": "Maintenance",
     "status": "active",
@@ -28,14 +28,36 @@
     "tape_progress_handed_back": "22 days of Phase 2 cutting — 95 cm was reached 27 Aug, 97 cm was last seen 5 Aug. Against the 15 Apr baseline he remains −8.5 kg and −11 cm, so this is three weeks given back, not the project.",
     "decision_2026_12_05": "Mathew chose on 5 Dec to LEAVE THE DRIFT over Christmas and reassess in January, and is considering a Jan+Feb cut targeting ~72 kg. Blood retests confirmed NOT booked. See phase3_proposal below.",
     "phase3_proposal": {
-      "status": "PROPOSED — not agreed, not started. Do not treat as an active phase.",
-      "target_kg": 72.0,
-      "window": "Jan–Feb 2027, ~8 weeks",
-      "arithmetic": "77.03 kg (7-reading avg) → 72.0 = 5.03 kg over 8 weeks = 0.63 kg/week = 692 kcal/day deficit. Below his demonstrated Phase 2 rate of 0.74 kg/wk on end-points and 0.66 kg/wk on 7-day averages, so feasible on past performance. If Christmas plus continued drift puts him at 78.0 on 1 Jan, the requirement rises to 6.0 ÷ 8.43 = 0.71 kg/week, which is at the TOP of his demonstrated range — so the January start weight materially changes the difficulty.",
-      "tdee_caveat": "CRITICAL: the 2,200 TDEE was back-calculated when he was running ~8,500 steps and ~670 active kcal/day. At the current ~4,900 steps and ~405 active kcal the first-order figure is ~1,935. That changes the required intake from ~1,508 to ~1,243 kcal/day for the same 0.63 kg/week. Phase 2 ran at 1,450 and was sustainable; ~1,240 for 8 weeks is a materially harder and higher-risk protocol, with worse adherence and more lean-mass loss while already detrained. DO NOT plan this phase against the 2,200 figure without first confirming activity has been restored.",
-      "biggest_lever": "Restoring activity to Sep levels is worth ~265 kcal/day = 0.24 kg/week of loss, or ~1.93 kg across an 8-week phase, for no dietary cost. Weather is the stated blocker, so this needs an INDOOR solution (the project's documented stair lever, treadmill, gym cardio) rather than waiting for outdoor walking to return.",
-      "why_72_is_a_sensible_target": "Not arbitrary — it clears two genuine thresholds for the first time in the project. BMI at 171 cm: 77.03 → 26.3, 72.0 → 24.6, i.e. first time under 25. Waist projected at the profile's 0.5–0.7 cm per kg rule: from 97 cm at 77.0 it lands 93.5–94.5 cm, and from the 95 cm at 74.6 it lands 93.2–93.7 — so at or below the 94 cm metabolic-syndrome criterion, which he has exceeded for the entire project. 72.0 would also be 2.89 kg below his best-ever 7-day average of 74.89, i.e. genuinely new territory.",
-      "sequencing_recommendation": "December is better spent on preparation than on weight loss: (1) GET THE BLOODS DRAWN BEFORE THE CUT STARTS — see open_actions, this window closes in January; (2) take a waist baseline, 67 days overdue; (3) restore steps and resistance training so the phase starts from a 2,200 TDEE rather than 1,935. Target for December is to stop the drift, not to lose."
+      "status": "AGREED 30 Dec 2026 — NOT YET ACTIVE. Dashboard phase still reads Maintenance; switch it on Mon 4 Jan after the morning weigh-in (see activation_note).",
+      "name": "Fat Loss — Winter Cut (working name)",
+      "start_date": "2027-01-04",
+      "start_weekday": "Monday",
+      "end_date": "2027-02-28",
+      "end_weekday": "Sunday",
+      "duration": "8 weeks (56 days)",
+      "target_kg": 74.0,
+      "target_revision": "Mathew revised the target from 72 kg to 74 kg on 30 Dec. Reason: weight drifted to 78.8 (29 Dec), so 72 would have needed (78.8-72.0) ÷ 8.3 wk = 0.82 kg/wk, equal to Phase 1's best rate and above Phase 2's 0.74.",
+      "provisional_start_kg": 78.8,
+      "start_kg_note": "78.8 is the single 29 Dec reading, taken in the Christmas window; logging is sparse (77.0 on 2 Dec, 77.7 on 16 Dec, 78.8 on 29 Dec). OVERWRITE with the Monday 4 Jan morning reading. Sensitivity of required rate to start weight: 77.7 -> 0.46, 78.8 -> 0.60, 79.5 -> 0.69 kg/wk. Some of the gain is likely holiday water, which would flush in week 1 and flatter the early numbers (Phase 1 and 2 both did this), so judge the rate from week 2.",
+      "arithmetic": "78.8 -> 74.0 = 4.8 kg over 8 weeks = 0.60 kg/wk = 0.60 x 7,700 = 4,620 kcal/wk = 660 kcal/day deficit (7,700 kcal/kg is a rule of thumb). Weekly deficit target 4,620 vs 5,250 in Phase 2, i.e. 12% gentler. 0.60 kg/wk is below both demonstrated rates (0.74 on end-points, 0.66 on 7-day averages for Phase 2; 0.83 for Phase 1).",
+      "intake_range": "TDEE is uncertain: 2,200 (back-calculated at ~8,500 steps/day) vs ~1,935 (first-order estimate at the Dec activity level, ~4,900 steps). Implied intake for 660/day deficit: 1,540 vs 1,275 kcal/day. Phase 2 avg 1,448 was sustainable. Restoring activity is therefore worth up to ~265 kcal/day of food. Settle the intake figure after week 1-2 from the actual weight slope rather than guessing now.",
+      "bmi_note": "74.0 kg = BMI 25.3 at 171 cm; BMI 25 is 73.1 kg. So 74 does not clear the BMI<25 line that 72 would have. Waist is the project's primary metric anyway, and still unmeasured since 29 Sep (97 cm).",
+      "activation_note": "On Mon 4 Jan: weigh, measure waist (navel, fasted), then set dashboard.json phase to a fat-loss phase with start_date 2027-01-04, target_date 2027-02-28, start_kg from that morning, target_kg 74.0, weekly_deficit_target 4620 and maintenance_kcal per the settled TDEE, archiving the Maintenance phase into previous_phases. Do this on the day rather than now: a future start_date risks the same blank-weight bug seen on 13 Sep, and the start weight is unknown until Monday.",
+      "preconditions": [
+        "BLOODS: T/LH and lipids still not booked. Draw BEFORE the deficit starts or LH/testosterone read falsely low again; only 5 days remain from 30 Dec.",
+        "Waist baseline on 4 Jan.",
+        "Plan indoor steps and resistance training; Dec steps were ~4,900/day vs ~8,500 in Sep."
+      ],
+      "superseded_72kg_analysis": {
+        "status": "PROPOSED — not agreed, not started. Do not treat as an active phase.",
+        "target_kg": 72.0,
+        "window": "Jan–Feb 2027, ~8 weeks",
+        "arithmetic": "77.03 kg (7-reading avg) → 72.0 = 5.03 kg over 8 weeks = 0.63 kg/week = 692 kcal/day deficit. Below his demonstrated Phase 2 rate of 0.74 kg/wk on end-points and 0.66 kg/wk on 7-day averages, so feasible on past performance. If Christmas plus continued drift puts him at 78.0 on 1 Jan, the requirement rises to 6.0 ÷ 8.43 = 0.71 kg/week, which is at the TOP of his demonstrated range — so the January start weight materially changes the difficulty.",
+        "tdee_caveat": "CRITICAL: the 2,200 TDEE was back-calculated when he was running ~8,500 steps and ~670 active kcal/day. At the current ~4,900 steps and ~405 active kcal the first-order figure is ~1,935. That changes the required intake from ~1,508 to ~1,243 kcal/day for the same 0.63 kg/week. Phase 2 ran at 1,450 and was sustainable; ~1,240 for 8 weeks is a materially harder and higher-risk protocol, with worse adherence and more lean-mass loss while already detrained. DO NOT plan this phase against the 2,200 figure without first confirming activity has been restored.",
+        "biggest_lever": "Restoring activity to Sep levels is worth ~265 kcal/day = 0.24 kg/week of loss, or ~1.93 kg across an 8-week phase, for no dietary cost. Weather is the stated blocker, so this needs an INDOOR solution (the project's documented stair lever, treadmill, gym cardio) rather than waiting for outdoor walking to return.",
+        "why_72_is_a_sensible_target": "Not arbitrary — it clears two genuine thresholds for the first time in the project. BMI at 171 cm: 77.03 → 26.3, 72.0 → 24.6, i.e. first time under 25. Waist projected at the profile's 0.5–0.7 cm per kg rule: from 97 cm at 77.0 it lands 93.5–94.5 cm, and from the 95 cm at 74.6 it lands 93.2–93.7 — so at or below the 94 cm metabolic-syndrome criterion, which he has exceeded for the entire project. 72.0 would also be 2.89 kg below his best-ever 7-day average of 74.89, i.e. genuinely new territory.",
+        "sequencing_recommendation": "December is better spent on preparation than on weight loss: (1) GET THE BLOODS DRAWN BEFORE THE CUT STARTS — see open_actions, this window closes in January; (2) take a waist baseline, 67 days overdue; (3) restore steps and resistance training so the phase starts from a 2,200 TDEE rather than 1,935. Target for December is to stop the drift, not to lose."
+      }
     },
     "decision": "Mathew chose on 30 Sep to ACCEPT 76.5 kg as the new maintenance baseline and hold here, rather than open a corrective cut. Recovery to 74.6 kg would have cost 1.9 ÷ 0.74 = 2.6 weeks at his demonstrated Phase 2 rate, or 3.8 weeks at a gentler 0.5 kg/wk; both were declined knowingly. dashboard.json phase start_kg and target_kg are already 76.5, so no change was needed there. Do not reopen this as a cut proposal in future sessions unless Mathew raises it.",
     "open_actions": [
